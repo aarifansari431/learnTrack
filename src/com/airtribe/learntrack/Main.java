@@ -21,7 +21,7 @@ public class Main {
                 System.out.println(enfe.getMessage());
             } catch (InvalidInputException iie) {
                 System.out.println(iie.getMessage());
-                System.out.println("Please choose a correct option.");
+                System.out.println("Please choose a correct option. ");
             }
     }
 }
